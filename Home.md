@@ -1,8 +1,8 @@
 # Commands:
 ```
 - /regiontp help - Shows all commands
-- /regiontp teleport/tp <region> <spawn> (-s) - Teleports all players within the region 
-to the specified location
+- /regiontp teleport/tp <region> <spawn> (-s) - Teleports all players within the region to the
+specified location
 - /regiontp setspawn <name> - Creates a spawn location
 - /regiontp delspawn <name> - Deletes a spawn location
 - /regiontp spawnlist - Lists all spawn locations
